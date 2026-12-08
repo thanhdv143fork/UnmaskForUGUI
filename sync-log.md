@@ -47,3 +47,4 @@ Automatically updated by the [Sync Upstream](.github/workflows/sync-upstream.yml
 | 2026-12-05 10:37:36 | mob-sakai/UnmaskForUGUI | 33356da | Already up to date |
 | 2026-12-06 10:17:36 | mob-sakai/UnmaskForUGUI | 33356da | Already up to date |
 | 2026-12-07 11:28:15 | mob-sakai/UnmaskForUGUI | 33356da | Already up to date |
+| 2026-12-08 13:08:12 | mob-sakai/UnmaskForUGUI | 33356da | Already up to date |
